@@ -1,0 +1,4 @@
+*.csv
+**/pitch.md
+pitch.md
+.DS_Store
