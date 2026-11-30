@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Demo only: delete the next line when the shop buys and the site goes live -->
+<meta name="robots" content="noindex, nofollow">
+<title>Shop name</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="../assets/shop.css">
+<script>
+/*
+  HOW TO MAKE A NEW SHOP
+  1. Copy this whole "_new-shop" folder and rename it, e.g. "numberten" (lowercase, no spaces).
+  2. Change the details below. Keep the "quotes" and commas.
+  3. Anything you don't have: leave it as "" or [] and that part of the page disappears.
+  Live link will be: https://noproblemerr-web.github.io/shop-demos/<folder-name>/
+*/
+window.SHOP = {
+  demo: true,                 // true = shows "demo / placeholder pictures" notes. Set false when the shop pays.
+
+  name: "ชื่อร้าน Shop Name",
+  area: "ชัยพฤกษ์ · ปากเกร็ด",   // small line under the name
+  description: "One sentence about the shop for Google/LINE previews",
+
+  // Look: theme = "matcha" | "espresso" | "thaitea" | "ocean" | "rose"
+  //       headingFont = "chonburi" | "kanit" | "mitr" | "pridi" | "sriracha"
+  theme: "espresso",
+  headingFont: "chonburi",
+  // Optional: override single colours, e.g. colors: { accent: "#8A5A2E" }
+
+  hero: {
+    // type "glass" = drawn drink with layers (cafés, tea, smoothie shops)
+    // type "photo" = big photo (restaurants, bakeries, salons). No photo yet? leave photo: "" and it shows a placeholder frame.
+    type: "glass",
+    headline: "เมนูเด่น\nของร้าน",        // \n = new line
+    lede: "One or two sentences on why people love this shop. Put [[words]] in double brackets to stop Thai words from splitting.",
+    layers: [                               // top to bottom, 1-5 layers (glass only)
+      { color: "#3B2416", label: "เอสเปรสโซ" },
+      { color: "#F3EBDD", label: "นมสด" }
+    ],
+    ice: true,
+    photo: "",                              // photo type only: link to the picture
+    photoLabel: "รูปเด่นของร้าน"
+  },
+
+  rating: "4.8",            // from Google Maps. "" to hide
+  reviewCount: "120",
+
+  menuTitle: "เมนูแนะนำ",
+  menuNote: "",
+  menu: [
+    { name: "กาแฟ", items: [
+      // price is optional ("65"). colors = little layer strip next to the item (optional)
+      { name: "ลาเต้", en: "Latte", tag: "ขายดี", desc: "Short description", price: "", colors: ["#3B2416","#F3EBDD"] },
+      { name: "อเมริกาโน่", en: "Americano", desc: "", price: "" }
+    ]},
+    { name: "ของหวาน", items: [
+      { name: "ครัวซองต์", en: "Croissant", desc: "", price: "" }
+    ]}
+  ],
+
+  // Up to 3. Add src: "https://..." when you have real photos; without src it shows a placeholder frame.
+  photos: [
+    { label: "รูปหน้าร้าน" },
+    { label: "เมนูเด่น" },
+    { label: "มุมนั่งในร้าน" }
+  ],
+
+  // Up to 4. icon = parking | ice | sweet | music | wifi | pet | seat | delivery | booking | plug | clock | leaf | heart | star
+  facts: [
+    { icon: "parking", title: "มีที่จอดรถ", text: "Short detail" },
+    { icon: "wifi", title: "มี Wi-Fi", text: "Short detail" }
+  ],
+
+  // Short quotes from Google reviews (first one is shown big). Up to 3.
+  reviews: [
+    "Best review quote here"
+  ],
+
+  // "HH:MM-HH:MM" or "" for closed. Late nights work too, e.g. "17:00-02:00".
+  hours: { mon: "08:00-17:00", tue: "08:00-17:00", wed: "08:00-17:00", thu: "08:00-17:00", fri: "08:00-17:00", sat: "08:00-17:00", sun: "" },
+
+  phone: "080 000 0000",
+  address: "บ้านเลขที่ ถนน\nตำบล อำเภอ จังหวัด รหัสไปรษณีย์",
+  locationNote: "",                                     // e.g. "ข้างเซเว่น ปากซอย 5"
+  map: { query: "Shop name as written on Google Maps", lat: "", lng: "" },   // lat/lng optional, from the Google Maps link
+  links: { line: "", facebook: "", instagram: "" }      // full links, e.g. "https://lin.ee/xxxx"
+};
+</script>
+<script src="../assets/shop.js" defer></script>
+</head>
+<body></body>
+</html>
